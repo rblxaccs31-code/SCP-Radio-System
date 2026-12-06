@@ -1,12 +1,12 @@
 -- SCP Radio System | ServerScriptService/SCPRadioServer.server.lua
--- Add your Roblox UserId to ADMIN_USER_IDS before testing broadcasts.
+-- Owner Roblox UserId is authorized to broadcast announcements.
 
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local TextService = game:GetService("TextService")
 
 local ADMIN_USER_IDS = {
-	-- [123456789] = true, -- Replace with your Roblox UserId.
+	[8556871225] = true,
 }
 
 local COMMAND_PREFIX = "!announce"
